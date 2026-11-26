@@ -1,4 +1,4 @@
-# Physics, Math and Engineering Projects in Python
+# STEM Projects in Python
 
 Ten short projects that use Python to answer real questions in physics, mathematics and engineering. Each one is a single file with clear comments, prints its results and saves a chart.
 
